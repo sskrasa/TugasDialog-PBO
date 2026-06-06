@@ -1,0 +1,13 @@
+Java 21 (LTS) adalah versi terbaru Java yang banyak digunakan saat ini.
+Fitur penting yang ditambahkan antara lain:
+- Record class untuk membuat kelas data lebih ringkas.
+- Pattern matching untuk instanceof dan switch, membuat kode lebih bersih.
+- Sealed classes untuk kontrol hierarki pewarisan.
+- Virtual threads (Project Loom) untuk concurrency ringan.
+- Improved garbage collectors seperti ZGC dan Shenandoah untuk performa lebih baik.
+
+Kelebihan Java terbaru:
+- Stabilitas dan dukungan jangka panjang (LTS).
+- Performa runtime lebih cepat dan penggunaan memori lebih efisien.
+- Fitur bahasa yang lebih modern dan ekspresif.
+- Ekosistem besar dengan library, framework, dan alat yang matang.
