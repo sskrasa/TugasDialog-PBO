@@ -1,13 +1,13 @@
-Java 21 (LTS) adalah versi terbaru Java yang banyak digunakan saat ini.
-Fitur penting yang ditambahkan antara lain:
-- Record class untuk membuat kelas data lebih ringkas.
-- Pattern matching untuk instanceof dan switch, membuat kode lebih bersih.
-- Sealed classes untuk kontrol hierarki pewarisan.
-- Virtual threads (Project Loom) untuk concurrency ringan.
-- Improved garbage collectors seperti ZGC dan Shenandoah untuk performa lebih baik.
+Java 26 adalah versi terbaru Java saat ini.
+Fitur penting yang ditambahkan atau disempurnakan antara lain:
+- Virtual threads (Project Loom) semakin matang untuk concurrency ringan.
+- Pattern matching dan record patterns membuat kode lebih ekspresif dan mudah dibaca.
+- Sealed classes dan enhanced type system untuk pengendalian hierarki kelas yang lebih baik.
+- Foreign Function & Memory API semakin stabil untuk interoperabilitas dengan native code.
+- Garbage collector yang terus meningkat, seperti ZGC dan Shenandoah, untuk performa dan latency yang lebih baik.
 
-Kelebihan Java terbaru:
-- Stabilitas dan dukungan jangka panjang (LTS).
-- Performa runtime lebih cepat dan penggunaan memori lebih efisien.
-- Fitur bahasa yang lebih modern dan ekspresif.
-- Ekosistem besar dengan library, framework, dan alat yang matang.
+Kelebihan Java 26:
+- Terbaru dengan peningkatan performa, keamanan, dan dukungan modul.
+- Bahasa lebih modern dan tetap kompatibel dengan kode Java lama.
+- Dukungan ekosistem besar untuk library, framework, dan alat pengembangan.
+- Cocok untuk aplikasi backend, cloud, dan sistem berskala besar.
